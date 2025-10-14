@@ -1,0 +1,38 @@
+.imgContainer img {
+    width: 350px;
+    height: 300px;
+}
+
+.imageWrap {
+    width: 500px;
+    height: 500px;
+    padding: 10px;
+    background-color: black;
+    border-radius: 20px;
+    margin: 20px;
+   
+    
+}
+
+.imgObject {
+    width: 100%;
+    height: 100%;
+    
+    
+}
+
+.searchResults {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+body{
+    justify-content: center !important;
+}
+
+#showMoreBtn {
+    margin-left: 1000px;
+    margin-bottom: 500px;
+}
